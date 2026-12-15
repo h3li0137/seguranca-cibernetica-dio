@@ -71,14 +71,12 @@ medusa -h 192.168.56.103 -u msfadmin -P pass.txt -M ftp
 
 ## 📂 Estrutura do Repositório
 ```
-├── README.md
-├── imagens/
-│   ├── 1000163683.png.jpg  # ping
-│   ├── 1000163692.png.jpg  # nmap
-│   ├── 1000163693.png.jpg  # ftp attack
-└── wordlists/
-    ├── users.txt
-    ├── pass.txt
+├── README.md              # Visão geral do projeto
+├── relatorio-seguranca.md # Este relatório
+├── 1000163683.png.jpg     # Print do teste de conectividade (ping)
+├── 1000163692.png.jpg     # Print da varredura com Nmap
+├── 1000163693.png.jpg     # Print da simulação com Medusa (FTP)
+└── imagens/               # Pasta reservada para imagens do projeto
 ```
 
 ---
